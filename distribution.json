@@ -665,6 +665,16 @@
           }
         },
         {
+          "id": "iris.mods:geckolib-forge-1-20-1-4-8-6:877dcd3bb3e7",
+          "name": "geckolib-forge-1.20.1-4.8.6",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 1045192,
+            "MD5": "877dcd3bb3e750f285385249690a3e91",
+            "url": "https://raw.githubusercontent.com/mael1978/IrisLauncherData/main/files/mods/geckolib-forge-1.20.1-4.8.6.jar"
+          }
+        },
+        {
           "id": "iris.mods:immediatelyfast-forge-1-5-5-1-20-4:4d776686d7da",
           "name": "ImmediatelyFast-Forge-1.5.5+1.20.4",
           "type": "ForgeMod",
@@ -705,33 +715,23 @@
           }
         },
         {
-          "id": "iris.mods:iris-1-0-0:484e521618ab",
-          "name": "iris-1.0.0",
+          "id": "iris.mods:irisanimaux-0-1-0:e758854ff5b7",
+          "name": "irisanimaux-0.1.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 36238519,
-            "MD5": "484e521618ab8c46782fc3387257f5cf",
-            "url": "https://raw.githubusercontent.com/mael1978/IrisLauncherData/main/files/mods/iris-1.0.0.jar"
+            "size": 60813882,
+            "MD5": "e758854ff5b70f2ce6b7e626c41ea409",
+            "url": "https://raw.githubusercontent.com/mael1978/IrisLauncherData/main/files/mods/irisanimaux-0.1.0.jar"
           }
         },
         {
-          "id": "iris.mods:irisessentials-0-17-13-e17n:ba60b7c3ae80",
-          "name": "irisessentials-0.17.13-E17N",
+          "id": "iris.mods:iriscore-1-0-0:7dc76e0f409e",
+          "name": "iriscore-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 1704196,
-            "MD5": "ba60b7c3ae80dacc6cd63bc2845382db",
-            "url": "https://raw.githubusercontent.com/mael1978/IrisLauncherData/main/files/mods/irisessentials-0.17.13-E17N.jar"
-          }
-        },
-        {
-          "id": "iris.mods:iris-tools-1-0-0-alpha-1:a38070689c9a",
-          "name": "iris_tools-1.0.0-alpha.1",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 786854,
-            "MD5": "a38070689c9a6ce1b5c50cba919e6fe9",
-            "url": "https://raw.githubusercontent.com/mael1978/IrisLauncherData/main/files/mods/iris_tools-1.0.0-alpha.1.jar"
+            "size": 79390040,
+            "MD5": "7dc76e0f409e892aa1dc370a52d6be48",
+            "url": "https://raw.githubusercontent.com/mael1978/IrisLauncherData/main/files/mods/iriscore-1.0.0.jar"
           }
         },
         {
