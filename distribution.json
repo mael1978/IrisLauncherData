@@ -685,12 +685,12 @@
           }
         },
         {
-          "id": "iris.mods:iriscore-1-0-0:e8a11e8d6f4a",
+          "id": "iris.mods:iriscore-1-0-0:64b0e206d2d6",
           "name": "iriscore-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 80965620,
-            "MD5": "e8a11e8d6f4ab5ba07e9832da54b8a5f",
+            "size": 80965619,
+            "MD5": "64b0e206d2d63a5eb0573512f5dcffc2",
             "url": "https://raw.githubusercontent.com/mael1978/IrisLauncherData/main/files/mods/iriscore-1.0.0.jar"
           }
         },
