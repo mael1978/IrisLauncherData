@@ -675,22 +675,22 @@
           }
         },
         {
-          "id": "iris.mods:irisanimaux-0-1-0:6eb354f03051",
+          "id": "iris.mods:irisanimaux-0-1-0:2481c3cacc77",
           "name": "irisanimaux-0.1.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 83013368,
-            "MD5": "6eb354f030518da32dae0ee0495a4aca",
+            "size": 85164918,
+            "MD5": "2481c3cacc77b4e8871ad88f4cfe23aa",
             "url": "https://raw.githubusercontent.com/mael1978/IrisLauncherData/main/files/mods/irisanimaux-0.1.0.jar"
           }
         },
         {
-          "id": "iris.mods:iriscore-1-0-0:fd88602b58e3",
+          "id": "iris.mods:iriscore-1-0-0:e25d61c51efb",
           "name": "iriscore-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 92171889,
-            "MD5": "fd88602b58e3ff675add259da1606c3d",
+            "size": 104741970,
+            "MD5": "e25d61c51efb81f72662fe33ef88fe09",
             "url": "https://raw.githubusercontent.com/mael1978/IrisLauncherData/main/files/mods/iriscore-1.0.0.jar"
           }
         },
