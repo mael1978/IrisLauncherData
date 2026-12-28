@@ -685,22 +685,22 @@
           }
         },
         {
-          "id": "iris.mods:iriscore-1-0-0:099b1fb6d54d",
+          "id": "iris.mods:iriscore-1-0-0:31b1da7ed814",
           "name": "iriscore-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 78716942,
-            "MD5": "099b1fb6d54d92aa9a2add6728d5d52c",
+            "size": 91106430,
+            "MD5": "31b1da7ed814c7cce6a71d375dd88506",
             "url": "https://raw.githubusercontent.com/mael1978/IrisLauncherData/main/files/mods/iriscore-1.0.0.jar"
           }
         },
         {
-          "id": "iris.mods:iriscore-images-1-0-0:9a4071fd8259",
+          "id": "iris.mods:iriscore-images-1-0-0:eedaffe5d54c",
           "name": "iriscore-images-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 60298877,
-            "MD5": "9a4071fd82598710492c678b7a38a38c",
+            "size": 75205371,
+            "MD5": "eedaffe5d54c285c09b0c61e4b419232",
             "url": "https://raw.githubusercontent.com/mael1978/IrisLauncherData/main/files/mods/iriscore-images-1.0.0.jar"
           }
         },
