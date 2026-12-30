@@ -685,23 +685,43 @@
           }
         },
         {
-          "id": "iris.mods:iriscore-1-0-0:31b1da7ed814",
+          "id": "iris.mods:iriscore-1-0-0:a2a0658f9f2f",
           "name": "iriscore-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 91106430,
-            "MD5": "31b1da7ed814c7cce6a71d375dd88506",
+            "size": 75050153,
+            "MD5": "a2a0658f9f2ff92de9ca87172ca52c98",
             "url": "https://raw.githubusercontent.com/mael1978/IrisLauncherData/main/files/mods/iriscore-1.0.0.jar"
           }
         },
         {
-          "id": "iris.mods:iriscore-images-1-0-0:eedaffe5d54c",
+          "id": "iris.mods:iriscore-images-1-0-0:82819a45f6cf",
           "name": "iriscore-images-1.0.0",
           "type": "ForgeMod",
           "artifact": {
-            "size": 75205371,
-            "MD5": "eedaffe5d54c285c09b0c61e4b419232",
+            "size": 56384331,
+            "MD5": "82819a45f6cfc076cd6dd27cceafda64",
             "url": "https://raw.githubusercontent.com/mael1978/IrisLauncherData/main/files/mods/iriscore-images-1.0.0.jar"
+          }
+        },
+        {
+          "id": "iris.mods:iriscore-livres-1-0-0:45d9a114b6ac",
+          "name": "iriscore-livres-1.0.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 42346245,
+            "MD5": "45d9a114b6ac7d4a18e8a5529cc5ddf6",
+            "url": "https://raw.githubusercontent.com/mael1978/IrisLauncherData/main/files/mods/iriscore-livres-1.0.0.jar"
+          }
+        },
+        {
+          "id": "iris.mods:iriscore-sons-1-0-0:457e946676aa",
+          "name": "iriscore-sons-1.0.0",
+          "type": "ForgeMod",
+          "artifact": {
+            "size": 44137507,
+            "MD5": "457e946676aac3cf3e14f4ce9de28a19",
+            "url": "https://raw.githubusercontent.com/mael1978/IrisLauncherData/main/files/mods/iriscore-sons-1.0.0.jar"
           }
         },
         {
